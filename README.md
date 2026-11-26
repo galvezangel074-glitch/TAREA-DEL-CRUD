@@ -14,6 +14,9 @@
 **Lenguaje de programación:** PHP · JavaScript · **II Semestre 2026**<br>
 **Instructor:** Ing. Irina Fong · **Grupo:** 1S3122
 
+**Estudiantes:**<br>
+Angel Galvez · 8-1038-857
+
 <br>
 
 ![PHP](https://img.shields.io/badge/PHP-8.3-777BB4?style=for-the-badge&logo=php&logoColor=white)
